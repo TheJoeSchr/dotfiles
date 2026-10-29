@@ -188,10 +188,10 @@ return {
     dependencies = {
       "marilari88/neotest-vitest",
     },
-    opts = {
-      adapters = {
-        ["neotest-vitest"] = {},
-      },
-    },
+    opts = function(_, opts)
+      -- This ensures 'neotest-vitest' is loaded only after lazy.nvim installs it
+      opts.adapters = opts.adapters or {}
+      table.insert(opts.adapters, require("neotest-vitest"))
+    end,
   },
 }
