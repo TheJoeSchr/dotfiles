@@ -114,7 +114,9 @@ if not command -sq yay
     if ask "Install yay"
         mkdir -p ~/.local/sources
         cd ~/.local/sources
-        sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
+        sudo pacman -S --needed git base-devel
+        git clone https://aur.archlinux.org/yay.git
+        cd yay && makepkg -si
         cd ~
     end
 end
