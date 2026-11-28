@@ -184,17 +184,13 @@ return {
     },
   },
   {
-    "aaronhallaert/continuous-testing.nvim",
-    -- %file will be replace with the test file
+    "nvim-neotest/neotest",
+    dependencies = {
+      "marilari88/neotest-vitest",
+    },
     opts = {
-      notify = true, -- The default is false
-      run_tests_on_setup = true, -- The default is true, run test on attach
-      framework_setup = {
-        javascript = {
-          test_tool = "vitest", -- cwd of the executing test will be at package.json
-          test_cmd = "yarn vitest run %file",
-          root_pattern = "tsconfig.json", -- used to populate the root option of vitest
-        },
+      adapters = {
+        ["neotest-vitest"] = {},
       },
     },
   },
