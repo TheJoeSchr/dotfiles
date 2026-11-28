@@ -15,9 +15,9 @@ if [ -d "$HOME/bin" ]; then
 fi
 
 # set PATH so it includes user's private bin if it exists
-if [ -d "$HOME/.local/bin" ]; then
-  PATH="$HOME/.local/bin:$PATH"
-fi
+# if [ -d "$HOME/.local/bin" ]; then
+#   PATH="$HOME/.local/bin:$PATH"
+# fi
 # adds pip bins to path
 export PY_USER_BIN=$(python -c 'import site; print(site.USER_BASE + "/bin")')
 export PY3_USER_BIN="$(python3 -m site --user-base)/bin"
