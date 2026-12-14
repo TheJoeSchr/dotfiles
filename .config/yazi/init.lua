@@ -1,15 +1,19 @@
 function Linemode:size_and_mtime()
-	local time = math.floor(self._file.cha.mtime or 0)
-	if time == 0 then
-		time = ""
-	elseif os.date("%Y", time) == os.date("%Y") then
-		time = os.date("%b %d %H:%M", time)
-	else
-		time = os.date("%b %d  %Y", time)
+	local s = tostring(self._file.cha.mtime or "")
+	local label = ""
+
+	-- "Di 29 Okt 2024 12:17:45" -> weekday, day, month, year, HH:MM(:SS)
+	local day, mon, year, hm = s:match("^%S+ (%d+) (%S+) (%d%d%d%d) (%d%d:%d%d)")
+	if year then
+		if year == os.date("%Y") then
+			label = string.format("%s %s %s", mon, day, hm) -- same year: with time
+		else
+			label = string.format("%s %s  %s", mon, day, year) -- other year: with year
+		end
 	end
 
 	local size = self._file:size()
-	return string.format("%s %s", size and ya.readable_size(size) or "-", time)
+	return string.format("%s %s", size and ya.readable_size(size) or "-", label)
 end
 
 function Status:name()

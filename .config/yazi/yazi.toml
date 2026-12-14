@@ -13,3 +13,15 @@ edit = [
 reveal = [
   { run = '${EDITOR:-vi} "$@"', desc = "reveal with $EDITOR", block = true, for = "unix" },
 ]
+
+[[plugin.prepend_fetchers]]
+id    = "git"
+group = "git"
+url   = "*"
+run   = "git"
+
+[[plugin.prepend_fetchers]]
+id    = "git"
+group = "git"
+url   = "*/"
+run   = "git"
