@@ -1,3 +1,6 @@
+local folder_sizes = {}
+local folder_loading = {}
+
 function Linemode:size_and_mtime()
 	local s = tostring(self._file.cha.mtime or "")
 	local label = ""
@@ -12,8 +15,45 @@ function Linemode:size_and_mtime()
 		end
 	end
 
-	local size = self._file:size()
-	return string.format("%s %s", size and ya.readable_size(size) or "-", label)
+	local size_str
+	if self._file.cha.is_dir then
+		local url = tostring(self._file.url)
+		if folder_sizes[url] then
+			size_str = ya.readable_size(folder_sizes[url]) or "0 B"
+		elseif folder_loading[url] then
+			local f = io.open(folder_loading[url], "r")
+			if f then
+				local content = f:read("*all")
+				f:close()
+				if content and content ~= "" then
+					local bytes = tonumber(content:match("^%s*(%d+)")) or 0
+					os.remove(folder_loading[url])
+					folder_sizes[url] = bytes
+					folder_loading[url] = nil
+					size_str = ya.readable_size(bytes) or "0 B"
+				else
+					size_str = "..."
+				end
+			else
+				size_str = "..."
+			end
+		else
+			local out_file = os.tmpname()
+			folder_loading[url] = out_file
+			local cmd = string.format(
+				"sh -c 'size=$(du -sb -- \"$1\" 2>/dev/null | cut -f1); echo \"${size:-0}\" > \"$2\" && (ya emit render 2>/dev/null || true)' _ %q %q &",
+				url,
+				out_file
+			)
+			os.execute(cmd)
+			size_str = "..."
+		end
+	else
+		local size = self._file:size()
+		size_str = size and ya.readable_size(size) or "!"
+	end
+
+	return string.format("%s %s", size_str, label)
 end
 
 function Status:name()
