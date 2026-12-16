@@ -128,7 +128,6 @@ NightTemperature=5000
 blurEnabled=false
 contrastEnabled=true
 coverswitchEnabled=true
-desktopchangeosdEnabled=false
 desktopgridEnabled=false
 diminactiveEnabled=true
 eyeonscreenEnabled=true
@@ -186,18 +185,19 @@ PopupHideDelay=500
 
 [Script-karousel]
 cursorFollowsFocus=true
+gapsInnerHorizontal=10
+gapsInnerVertical=4
 gapsOuterBottom=0
 gapsOuterLeft=0
 gapsOuterRight=0
 gapsOuterTop=0
 noLayering=true
-offScreenOpacity=98
 presetWidths=50%, 100%, 75%, 25%
 reMaximize=true
 resizeNeighborColumn=true
-scrollingCentered=true
+scrollingGrouped=true
 scrollingLazy=false
-stackColumnsByDefault=true
+stackOffsetY=16
 tiledKeepBelow=false
 untileOnDrag=false
 windowRules=[\n    {\n        "class": "ksmserver-logout-greeter",\n        "tile": false\n    },\n    {\n        "class": "kcalc",\n        "tile": false\n    },\n    {\n        "class": "org.kde.kcalc",\n        "tile": false\n    },\n    {\n        "class": "kfind",\n        "tile": true\n    },\n    {\n        "class": "org.kde.kfind",\n        "tile": true\n    },\n    {\n        "class": "kruler",\n        "tile": false\n    },\n    {\n        "class": "org.kde.kruler",\n        "tile": false\n    },\n    {\n        "class": "krunner",\n        "tile": false\n    },\n    {\n        "class": "org.kde.krunner",\n        "tile": false\n    },\n    {\n        "class": "yakuake",\n        "tile": false\n    },\n    {\n        "class": "org.kde.yakuake",\n        "tile": false\n    },\n    {\n        "class": "zoom",\n        "caption": "Zoom Cloud Meetings|zoom|zoom <2>",\n        "tile": false\n    },\n    {\n        "class": "jetbrains-idea",\n        "caption": "splash",\n        "tile": false\n    },\n    {\n        "class": "jetbrains-studio",\n        "caption": "splash",\n        "tile": false\n    },\n    {\n        "class": "jetbrains-idea",\n        "caption": "Unstash Changes|Paths Affected by stash@.*",\n        "tile": true\n    },\n    {\n        "class": "jetbrains-studio",\n        "caption": "Unstash Changes|Paths Affected by stash@.*",\n        "tile": true\n    },   \n    {\n        "class": "steam",\n        "caption": "Steam Big Picture Mode",\n        "tile": false\n    }\n]
@@ -269,6 +269,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 [Tiling][55ec361b-584e-5118-85b5-e017cf4f7509]
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][56d7c0b2-c502-4c09-a3a5-5f97bf6ee652][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][56d7c0b2-c502-4c09-a3a5-5f97bf6ee652][5b2cb1a4-34fb-4103-af92-fed33e84b7d8]
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
@@ -304,6 +308,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 [Tiling][886d5399-f9f4-53c5-bd93-4859e63c69fb]
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][95d0502a-c549-4d67-b087-549883865cad][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][95d0502a-c549-4d67-b087-549883865cad][5b2cb1a4-34fb-4103-af92-fed33e84b7d8]
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
@@ -319,6 +327,10 @@ padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][95d0502a-c549-4d67-b087-549883865cad][d9819899-11e0-4946-9a4e-f573c1ff796f]
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][99329017-01c0-43bb-96ee-b7490a0bb645][]
+padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][99329017-01c0-43bb-96ee-b7490a0bb645][5b2cb1a4-34fb-4103-af92-fed33e84b7d8]
