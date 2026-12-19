@@ -400,7 +400,7 @@ end
 
 if ask "Install 1password + CLI"
     curl -sS https://downloads.1password.com/linux/keys/1password.asc | gpg --import
-    install --overwrite "/opt/1Password/*" 1password 1password-cli
+    yay -S 1password 1password-cli --overwrite "/opt/1Password/*"
 end
 # 1. create some space on steamdeck
 if test "$is_steam" = true
