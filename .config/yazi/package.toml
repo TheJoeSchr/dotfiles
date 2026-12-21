@@ -1,12 +1,12 @@
 [[plugin.deps]]
 use = "yazi-rs/plugins:git"
-rev = "a2dbdf0"
+rev = "67cefda"
 hash = "347cc6b190eb0c2fd60513cc7ae37412"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:jump-to-char"
-rev = "a2dbdf0"
-hash = "7a4b4237223aaa94e589d1c01a23542a"
+rev = "67cefda"
+hash = "7a56c8db733207efcf64d1fe6061c33b"
 
 [[plugin.deps]]
 use = "dawsers/toggle-view"
@@ -15,7 +15,7 @@ hash = "a5fefd7e796960eea67cebb29d77912a"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:full-border"
-rev = "a2dbdf0"
+rev = "67cefda"
 hash = "17ebde15c4349f90aedbc45984b98db2"
 
 [[plugin.deps]]
@@ -35,7 +35,7 @@ hash = "92fbb5483657fa7976cdf4e0104e18e0"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:smart-filter"
-rev = "a2dbdf0"
+rev = "67cefda"
 hash = "d6f7351ea25a43c9b5f4315fa1e23935"
 
 [[plugin.deps]]
@@ -45,7 +45,7 @@ hash = "32558ab53db6009fb2b0c131c437a139"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:toggle-pane"
-rev = "a2dbdf0"
+rev = "67cefda"
 hash = "5b2fbef7d1513ce38ff72623a071a5e"
 
 [[plugin.deps]]
@@ -55,7 +55,7 @@ hash = "b84a85f3b513bd9c0a0ab93cc7c8e4c3"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:diff"
-rev = "a2dbdf0"
+rev = "67cefda"
 hash = "14558d2829c0aa05e99c57de8f74d199"
 
 [[plugin.deps]]
