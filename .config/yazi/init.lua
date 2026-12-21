@@ -41,12 +41,12 @@ function Linemode:size_and_mtime()
 			local out_file = os.tmpname()
 			folder_loading[url] = out_file
 			local cmd = string.format(
-				"sh -c 'size=$(du -sb -- \"$1\" 2>/dev/null | cut -f1); echo \"${size:-0}\" > \"$2\" && (ya emit render 2>/dev/null || true)' _ %q %q &",
+				'sh -c \'size=$(du -sb -- "$1" 2>/dev/null | cut -f1); echo "${size:-0}" > "$2" && (ya emit render 2>/dev/null || true)\' _ %q %q &',
 				url,
 				out_file
 			)
 			os.execute(cmd)
-			size_str = "..."
+			size_str = "???"
 		end
 	else
 		local size = self._file:size()
